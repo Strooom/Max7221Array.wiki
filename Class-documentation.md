@@ -1,7 +1,8 @@
 ## Features
-* Support a 2D array of up to 256 devices.
+* Support a 2D array of up to 256 devices. (16384 pixels)
 * The physical location of the device (it's position in the daisy-chain) can be mapped onto a logical position in the display.
 * Each device can be rotated or its axis flipped in order to adjust its physical positioning to 
+* An image can be prepared in the MCU displayData RAM, and then the complete displayData RAM contents is transferred to the devices.
 
 
 
