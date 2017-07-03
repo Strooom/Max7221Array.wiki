@@ -1,6 +1,6 @@
-This is a C++ class to support driving LED dot-matrix displays based on Max7221 driver IC.
+This is a C++ class to support driving LED dot-matrix displays based on the Max7221 driver IC.
 
-The Max7221 supports driving up to 8*8 LEDs and popular uses are driving (up to) 8 seven-segment LED-displays, or an 8*8 dot-matrix LED display.
+The Max7221 supports driving up to 8x8 LEDs and popular uses are driving (up to) 8 seven-segment LED-displays, or an 8x8 dot-matrix LED display.
 
 ![8x8 Dot-Matrix-LED - Front](https://github.com/Strooom/Max7221Array/blob/master/Reference%20Materials/8x8-matrix-front.jpg)
 ![8x8 Dot-Matrix-LED - Back](https://github.com/Strooom/Max7221Array/blob/master/Reference%20Materials/8x8-matrix-back.jpg)
