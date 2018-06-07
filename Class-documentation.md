@@ -7,7 +7,7 @@
 
 
 ## Instructions
-This is not an Arduino 'library'. In order to use the class, simply **copy** the .cpp and .h files into your project directory. Then you modify a number of class constants according to your hardware configuration : 
+Modify a number of class constants according to your hardware configuration : 
 * which pin controls the SPI ChipSelect (CS) line
 * how many columns of devices
 * how many rows of devices
